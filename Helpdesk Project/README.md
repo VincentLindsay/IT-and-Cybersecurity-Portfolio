@@ -4,11 +4,15 @@
 
 # Tools Used
 - VMware Workstation Pro: Hypervisor
+- Windows Server 2022: Domain Controller
+- Windows 11 Pro: User Workstation
+- Action1: Patch Management Platform
 
 # Table of contents
 - [Deploying Windows Server 2022](#1-Deploying-Windows-Server-2022)
 - [Configuring Active Directory]
 - [Creating User Accounts]
+- [Deploying a Windows 11 client]
 
 # 1) Deploying Windows Server 2022
 - I obtained the ISO file to deploy the Windows server on Microsoft's evaluation center webpage
@@ -61,12 +65,23 @@
 <img width="1472" height="699" alt="image" src="https://github.com/user-attachments/assets/b444e19b-6d16-47ed-9e78-7c4639966828" />
 
 
-# 4) Deploying the Windows 11 client
-- This section involves the installation of a Windows 11 VM, and adding the machine to the **phoenixtech.net** domain.
+# 4) Deploying a Windows 11 client
+- This section involves the installation of two Windows 11 VMs, and joining the machines to the **phoenixtech.net** domain.
 
+- I obtained an ISO file for Windows 11 on the Download Windows 11 page: https://www.microsoft.com/en-us/software-download/windows11
+- Once I downloaded the disk file, I configured it through VMware, but I changed the network settings to be host-only to bypass the microsoft account page.
+<img width="1142" height="432" alt="image" src="https://github.com/user-attachments/assets/eaa9302e-3bed-443f-b2ce-0cfc129f1d50" />
 
+- Once Windows 11 booted up, I followed the installation instructions
+<img width="927" height="666" alt="image" src="https://github.com/user-attachments/assets/b68e41f2-dc13-47b6-9622-c59bb3ab9cfa" />
 
+- Once I reached this screen, I pressed Shift+fn+f10 to bring up a command prompt and used the command OOBE\BYPASSNRO to allow me to create a local account
+<img width="942" height="665" alt="image" src="https://github.com/user-attachments/assets/896e9366-62aa-407f-9744-f89bbc62d744" />
 
+- By clicking the option of "I don't have internet", I was able to create a local account, and finish the setup process of the VM.
+<img width="937" height="605" alt="image" src="https://github.com/user-attachments/assets/e1de0f91-3a8e-4de8-a382-79ff1bd9b718" />
+
+- Once the VM was configured, I began to configure the domain's network settings.
 
 
 
